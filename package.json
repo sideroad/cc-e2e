@@ -1,0 +1,52 @@
+{
+  "name": "cc-e2e",
+  "version": "0.1.0",
+  "description": "CLI tool to scaffold E2E testing infrastructure for Claude Code projects",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "e2e",
+    "playwright",
+    "testing",
+    "scaffolding"
+  ],
+  "author": "sideroad",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sideroad/cc-e2e"
+  },
+  "homepage": "https://github.com/sideroad/cc-e2e#readme",
+  "bugs": {
+    "url": "https://github.com/sideroad/cc-e2e/issues"
+  },
+  "bin": {
+    "cc-e2e": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "echo 'No build required'",
+    "test": "echo 'No tests yet'",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run lint && npm run test"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.2.23",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.0.0"
+  }
+}
